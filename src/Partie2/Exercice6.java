@@ -1,0 +1,33 @@
+package Partie2;
+import java.util.Scanner;
+
+public class Exercice6 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		try(Scanner sc = new Scanner(System.in)){
+
+        int[] tab = new int[10];
+
+        for (int i = 0; i < 10; i++) {
+            System.out.print("tab[" + i + "] = ");
+            tab[i] = sc.nextInt();
+        }
+
+        System.out.print("Nombre à rechercher : ");
+        int x = sc.nextInt();
+
+        for (int i = 0; i < 10; i++) {
+            if (tab[i] == x) {
+                System.out.println("Trouvé à la position : " + i);
+            }
+        }
+	}
+}
+}
+	
+
+     
+	
+
+
