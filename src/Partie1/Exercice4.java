@@ -4,8 +4,8 @@ import java.util.Scanner;
 public class Exercice4 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		try(Scanner sc = new Scanner(System.in)){
+		
+		Scanner sc = new Scanner(System.in);
 
         System.out.print("Entrer N : ");
         int n = sc.nextInt();
@@ -18,10 +18,10 @@ public class Exercice4 {
             i++;
         }
 
-        System.out.println("La somme = " + somme);
+        System.out.println("La Somme = " + somme);
     }
-	}
+}
 
-	}
+	
 
 

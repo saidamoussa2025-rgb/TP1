@@ -4,9 +4,8 @@ import java.util.Scanner;
 public class Exercice14 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		try(Scanner sc = new Scanner(System.in)){
-
+		
+		Scanner sc = new Scanner(System.in);
         System.out.print("Entrer une chaîne : ");
         String s = sc.nextLine();
 
@@ -25,4 +24,4 @@ public class Exercice14 {
 
 	}
 
-}
+

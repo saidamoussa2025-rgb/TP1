@@ -5,7 +5,7 @@ public class Exercice3 {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		try( Scanner sc = new Scanner(System.in)){
+		 Scanner sc = new Scanner(System.in);
 
 	        System.out.print("Entrer un nombre : ");
 	        int n = sc.nextInt();
@@ -14,8 +14,8 @@ public class Exercice3 {
 	            System.out.println(n + " * " + i + " = " + (n * i));
 	        }
 	    }
-	}
+}
 
-	}
+	
 
 

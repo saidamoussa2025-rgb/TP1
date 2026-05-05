@@ -4,8 +4,8 @@ import java.util.Scanner;
 public class Exercice1 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		 try(Scanner sc = new Scanner(System.in)){
+		
+		 Scanner sc = new Scanner(System.in);
 
 	        System.out.print("Entrer un nombre : ");
 	        int n = sc.nextInt();
@@ -19,8 +19,8 @@ public class Exercice1 {
 	        }
 	       
 	    }
-	 }
-	}
+ }
+	
 
 
 

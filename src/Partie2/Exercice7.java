@@ -3,24 +3,24 @@ import java.util.Scanner;
 public class Exercice7 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-		try(Scanner sc = new Scanner(System.in)){
+		
+		Scanner sc = new Scanner(System.in);
 
         System.out.print("Entrer N : ");
         int n = sc.nextInt();
 
-        int[] tab = new int[n];
+        int[] t = new int[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.print("tab[" + i + "] = ");
-            tab[i] = sc.nextInt();
+            System.out.print("t[" + i + "] = ");
+            t[i] = sc.nextInt();
         }
 
-        int max = tab[0];
+        int max = t[0];
 
         for (int i = 1; i < n; i++) {
-            if (tab[i] > max) {
-                max = tab[i];
+            if (t[i] > max) {
+                max = t[i];
             }
         }
 
@@ -29,4 +29,4 @@ public class Exercice7 {
 
 	}
 
-}
+

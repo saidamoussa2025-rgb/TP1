@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class Exercice2 {
 	public static void main(String[] args) {
-        try(Scanner sc = new Scanner(System.in)){
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Entrer a : ");
         int a = sc.nextInt();
@@ -26,8 +26,8 @@ public class Exercice2 {
 
         System.out.println("Le plus grand est : " + max);
     }
-	}
 }
+
 
 	
 
