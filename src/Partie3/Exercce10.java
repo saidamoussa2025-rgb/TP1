@@ -5,7 +5,6 @@ public class Exercce10 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int[][] matrice = new int[3][3];
-        
         int[][] transposee = new int[3][3];
         System.out.println("Entrez les éléments de la matrice 3x3 :");
         for (int i = 0; i < 3; i++) {

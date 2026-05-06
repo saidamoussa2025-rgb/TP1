@@ -4,7 +4,6 @@ import java.util.Scanner;
 public class Exercice3 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 		 Scanner sc = new Scanner(System.in);
 
 	        System.out.print("Entrer un nombre : ");

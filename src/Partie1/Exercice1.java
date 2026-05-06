@@ -2,9 +2,7 @@ package Partie1;
 import java.util.Scanner;
 
 public class Exercice1 {
-
 	public static void main(String[] args) {
-		
 		 Scanner sc = new Scanner(System.in);
 
 	        System.out.print("Entrer un nombre : ");
@@ -17,7 +15,6 @@ public class Exercice1 {
 	        } else {
 	            System.out.println("Nul");
 	        }
-	       
 	    }
  }
 	

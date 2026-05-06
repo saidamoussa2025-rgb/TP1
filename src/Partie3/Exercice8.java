@@ -24,7 +24,6 @@ public class Exercice8 {
 	            System.out.println();
 	        }
 	    }
-
 	}
 
 

@@ -22,7 +22,6 @@ public class Exercice5 {
             System.out.println(t[i]);
         }
     }
-
 }
 	
 
